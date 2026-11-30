@@ -1,0 +1,242 @@
+{
+  "skip": "Aller au contenu",
+  "nav": {
+    "language": "Langue",
+    "admin": "Connexion équipe",
+    "menu": "Boulangerie",
+    "order": "Ma commande",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Notice de confidentialité (espace réservé)",
+    "demo": "Zoet & Zout est une démo de portfolio. La boulangerie, les produits et les personnes sont fictifs."
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "home": "Retour à l'accueil"
+  },
+  "login": {
+    "title": "Connexion équipe",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "invalid": "E-mail ou mot de passe incorrect.",
+    "demoHint": "Comptes démo : owner@cakeorder.demo ou staff@cakeorder.demo, mot de passe demo1234"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "topic": "Sujet",
+    "body": "Votre message",
+    "bodyHint": "Au moins 10 caractères.",
+    "hp": "Laissez ce champ vide",
+    "submit": "Envoyer le message",
+    "submitting": "Envoi…",
+    "privacy": "Nous gardons votre nom, e-mail et message uniquement pour vous répondre.",
+    "thanksTitle": "Merci !",
+    "thanks": "Votre message est bien reçu. Nous répondons sous deux jours ouvrables.",
+    "lead": "Des questions, des allergies ou un gâteau spécial ? Écrivez-nous, nous répondons vite."
+  },
+  "conterr": {
+    "INVALID": "Vérifiez le formulaire : un nom, un e-mail valide, un sujet et un message d'au moins 10 caractères.",
+    "SPAM": "Votre message ressemble à du spam et n'a pas été envoyé.",
+    "TOO_MANY": "Trop de messages de cet e-mail aujourd'hui.",
+    "generic": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "messages": "Messages",
+      "activity": "Activité",
+      "signOut": "Se déconnecter",
+      "orders": "Commandes",
+      "production": "Production",
+      "products": "Produits"
+    },
+    "forbidden": "Vous n'avez pas accès à cette page.",
+    "done": "Enregistré.",
+    "save": "Enregistrer",
+    "create": "Créer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "open": "Ouvrir",
+    "empty": "Rien ici pour le moment.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Marquer traité",
+      "reopen": "Rouvrir"
+    },
+    "activity": {
+      "title": "Historique d'activité"
+    },
+    "errors": {
+      "INVALID": "Vérifiez la saisie.",
+      "NOT_FOUND": "Cet élément n'existe pas.",
+      "DUPLICATE": "Cela existe déjà.",
+      "SPAM": "Rejeté comme spam.",
+      "TOO_MANY": "Trop de demandes.",
+      "BAD_STATE": "Ce n'est pas possible dans l'état actuel.",
+      "FORBIDDEN": "Vous n'êtes pas autorisé à faire cela.",
+      "TOO_EARLY": "Trop tôt : une commande est prête dès la veille du jour de retrait et retirée le jour de retrait.",
+      "HAS_ORDERS": "Plus d'unités sont déjà promises pour un jour à venir que cette limite ne le permet."
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "dueToday": "À remettre aujourd'hui",
+      "pending": "En attente d'acompte",
+      "upcoming": "Commandes à venir",
+      "value": "Montant commandé aujourd'hui"
+    },
+    "od": {
+      "title": "Commandes",
+      "day": "Jour de retrait",
+      "show": "Afficher",
+      "none": "Aucune commande pour ce jour.",
+      "ready": "Prête",
+      "collected": "Retirée",
+      "cancel": "Annuler la commande",
+      "reason": "Motif de l'annulation",
+      "deposit": "acompte {amount}",
+      "at": "à {time}"
+    },
+    "pd": {
+      "title": "Production",
+      "day": "Jour",
+      "show": "Afficher",
+      "units": "{ordered} sur {max}"
+    },
+    "pr": {
+      "title": "Produits",
+      "pause": "Mettre en pause",
+      "resume": "Reprendre",
+      "hide": "Masquer",
+      "show": "Afficher",
+      "new": "Ajouter un produit",
+      "category": "Catégorie",
+      "price": "Prix en euros",
+      "lead": "Délai (jours)",
+      "cutoff": "Heure limite",
+      "max": "Limite quotidienne (unités)",
+      "custom": "Gâteau sur mesure (saveur, texte, acompte)",
+      "nameEn": "Nom (anglais)",
+      "nameNl": "Nom (néerlandais)",
+      "nameFr": "Nom (français)",
+      "descEn": "Description (anglais)",
+      "descNl": "Description (néerlandais)",
+      "descFr": "Description (français)"
+    }
+  },
+  "meta": {
+    "homeTitle": "Zoet & Zout – gâteaux et commandes de boulangerie à Louvain",
+    "homeDesc": "Boulangerie démo : gâteaux sur mesure avec votre saveur et message, pâtisseries et pain. Commandez à emporter, voyez le premier jour possible et versez un acompte pour les gâteaux sur mesure.",
+    "menuTitle": "Gâteaux, pâtisseries et pain – Zoet & Zout",
+    "menuDesc": "Gâteaux sur mesure, pâtisseries et pain avec tailles, saveurs et délais."
+  },
+  "demoBanner": "Site démo – boulangerie fictive. Les commandes sont gratuites dans cette démo, rien n'est cuit et aucun e-mail n'est envoyé.",
+  "privacy": {
+    "title": "Notice de confidentialité (espace réservé)",
+    "p1": "Ceci est un site démo. Remplacez ce texte par votre vraie notice avant la mise en ligne.",
+    "p2": "Une commande conserve votre nom, e-mail, téléphone, le texte souhaité sur un gâteau et votre remarque pour le préparer et vous permettre de le suivre via votre lien privé. Votre panier est conservé dans un cookie de votre navigateur jusqu'à la commande. Pas de cookies de suivi ni de vraies données de paiement : l'acompte de cette démo est seulement simulé.",
+    "p3": "Les remarques sur les allergies servent uniquement à informer les boulangers."
+  },
+  "home": {
+    "kicker": "Louvain · cuit sur commande",
+    "title": "Fait pour votre jour.",
+    "lead": "Choisissez un gâteau, une saveur et un message. Nous montrons le premier jour de retrait pour tout votre panier et gardons votre place 24 heures pendant que vous versez l'acompte.",
+    "cta": "Voir la boulangerie",
+    "hoursTitle": "Retrait",
+    "hours": "Du mardi au samedi 08h00–17h00, dimanche 08h00–13h00. Fermé le lundi, le jour de Noël et le Nouvel An.",
+    "rulesTitle": "Comment commander",
+    "rules": "Chaque produit a un délai et une limite quotidienne. Les gâteaux sur mesure demandent un acompte de 30 % sous 24 heures. Vous pouvez annuler gratuitement jusqu'à 48 heures avant le jour de retrait."
+  },
+  "menu": {
+    "title": "Gâteaux, pâtisseries et pain",
+    "lead": "Les prix incluent la TVA. Les produits en pause sont signalés.",
+    "add": "Ajouter au panier",
+    "qty": "Quantité",
+    "size": "Taille",
+    "flavour": "Saveur",
+    "inscription": "Texte sur le gâteau (30 caractères max, facultatif)",
+    "paused": "En pause pour l'instant",
+    "leadSame": "Le jour même si commandé avant {h}h00",
+    "leadDays": "Commandez {n} jour(s) à l'avance (avant {h}h00)",
+    "custom": "Gâteau sur mesure : 30 % d'acompte",
+    "added": "Ajouté à votre panier.",
+    "cartLink": "Voir le panier ({n}) · {total}"
+  },
+  "cart": {
+    "title": "Votre panier",
+    "empty": "Votre panier est vide.",
+    "remove": "Retirer",
+    "plus": "Un de plus",
+    "minus": "Un de moins",
+    "total": "Total",
+    "deposit": "Acompte après la commande (30 % de la commande)",
+    "earliest": "Premier retrait pour ce panier : {day}",
+    "checkout": "Choisir un jour de retrait",
+    "fix": "Quelque chose a changé dans votre panier : {msg}"
+  },
+  "ck": {
+    "title": "Paiement",
+    "day": "Jour de retrait",
+    "window": "Heure de retrait",
+    "soldOut": "(complet)",
+    "noDays": "Aucun jour de retrait possible pour ce panier dans les 30 prochains jours.",
+    "details": "Vos coordonnées",
+    "name": "Nom",
+    "email": "E-mail (pour votre lien privé)",
+    "phone": "Téléphone",
+    "note": "Allergies ou remarques (facultatif)",
+    "pay": "Vous payez le reste au retrait.",
+    "hp": "Laissez ce champ vide",
+    "submit": "Passer la commande",
+    "submitting": "Envoi…",
+    "show": "Voir les heures"
+  },
+  "ckerr": {
+    "INVALID": "Vérifiez votre nom, e-mail, téléphone et le panier.",
+    "SPAM": "Cela ressemble à du spam, donc rien n'a été envoyé.",
+    "SOLD_OUT": "Désolé, l'un des produits est complet pour ce jour. Choisissez un autre jour.",
+    "TOO_SOON": "Ce jour est trop proche pour un article de votre panier.",
+    "OUT_OF_WINDOW": "Vous pouvez commander jusqu'à 30 jours à l'avance.",
+    "BAD_WINDOW": "Cette heure de retrait n'est pas disponible.",
+    "TOO_MANY": "Vous avez déjà trois commandes ouvertes.",
+    "EMPTY_CART": "Votre panier est vide.",
+    "PRODUCT_GONE": "Un produit de votre panier n'est plus disponible.",
+    "PRODUCT_PAUSED": "Un produit de votre panier est en pause.",
+    "BAD_VARIANT": "Une taille de votre panier n'est pas valide.",
+    "BAD_FLAVOUR": "Un gâteau sur mesure demande l'une de ses saveurs.",
+    "BAD_INSCRIPTION": "Le texte sur un gâteau peut contenir 30 lettres, chiffres ou ponctuations simples au maximum, et seuls les gâteaux sur mesure portent du texte.",
+    "generic": "Une erreur est survenue. Réessayez."
+  },
+  "od": {
+    "title": "Votre commande",
+    "number": "Commande n°{n}",
+    "newNote": "Merci ! Gardez cette page : le lien est privé et montre l'avancement de votre commande.",
+    "status": {
+      "PENDING_DEPOSIT": "En attente d'acompte",
+      "CONFIRMED": "Confirmée",
+      "READY": "Prête à retirer",
+      "COLLECTED": "Retirée",
+      "CANCELLED": "Annulée",
+      "EXPIRED": "Expirée"
+    },
+    "pickup": "Retrait",
+    "reason": "Motif",
+    "depositTitle": "Versez l'acompte",
+    "depositText": "Votre gâteau sur mesure est réservé jusqu'à {time}. Versez l'acompte de {amount} avant, sinon la place est donnée à quelqu'un d'autre. Dans cette démo, le bouton ne fait que simuler le paiement.",
+    "pay": "Payer l'acompte (démo)",
+    "paid": "Acompte payé : {amount}. Le reste se paie au retrait.",
+    "cancel": "Annuler cette commande",
+    "cancelHint": "Gratuit jusqu'à 48 heures avant l'ouverture du jour de retrait.",
+    "cancelled": "Commande annulée.",
+    "late": "L'annulation en ligne a fermé 48 heures avant le jour de retrait. Appelez-nous.",
+    "err": {
+      "LATE": "Trop tard pour annuler en ligne. Appelez-nous.",
+      "BAD_STATE": "Ce n'est plus possible.",
+      "EXPIRED": "Cette commande a expiré car l'acompte n'a pas été payé à temps.",
+      "NOT_FOUND": "Ce lien n'est pas valide."
+    }
+  }
+}

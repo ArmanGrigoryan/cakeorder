@@ -1,0 +1,242 @@
+{
+  "skip": "Naar de inhoud",
+  "nav": {
+    "language": "Taal",
+    "admin": "Personeel",
+    "menu": "Bakkerij",
+    "order": "Mijn bestelling",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacyverklaring (plaatshouder)",
+    "demo": "Zoet & Zout is een portfolio-demo. De bakkerij, producten en personen zijn fictief."
+  },
+  "errors": {
+    "notFound": "Pagina niet gevonden",
+    "home": "Terug naar home"
+  },
+  "login": {
+    "title": "Personeel inloggen",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Aanmelden",
+    "invalid": "Verkeerd e-mailadres of wachtwoord.",
+    "demoHint": "Demo-accounts: owner@cakeorder.demo of staff@cakeorder.demo, wachtwoord demo1234"
+  },
+  "contact": {
+    "title": "Neem contact op",
+    "name": "Je naam",
+    "email": "E-mail",
+    "topic": "Onderwerp",
+    "body": "Je bericht",
+    "bodyHint": "Minstens 10 tekens.",
+    "hp": "Laat dit veld leeg",
+    "submit": "Bericht versturen",
+    "submitting": "Bezig met verzenden…",
+    "privacy": "We bewaren je naam, e-mail en bericht enkel om je te antwoorden.",
+    "thanksTitle": "Bedankt!",
+    "thanks": "Je bericht is binnen. We antwoorden binnen twee werkdagen.",
+    "lead": "Vragen, allergieën of een speciale taart? Schrijf ons en we antwoorden snel."
+  },
+  "conterr": {
+    "INVALID": "Controleer het formulier: een naam, een geldig e-mailadres, een onderwerp en een bericht van minstens 10 tekens.",
+    "SPAM": "Je bericht lijkt spam en werd niet verstuurd.",
+    "TOO_MANY": "Te veel berichten van dit e-mailadres vandaag.",
+    "generic": "Er ging iets mis. Probeer het opnieuw."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Overzicht",
+      "messages": "Berichten",
+      "activity": "Activiteit",
+      "signOut": "Afmelden",
+      "orders": "Bestellingen",
+      "production": "Productie",
+      "products": "Producten"
+    },
+    "forbidden": "Je hebt geen toegang tot deze pagina.",
+    "done": "Opgeslagen.",
+    "save": "Opslaan",
+    "create": "Maken",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "open": "Openen",
+    "empty": "Hier staat nog niets.",
+    "ms": {
+      "title": "Berichten",
+      "markHandled": "Markeer afgehandeld",
+      "reopen": "Heropenen"
+    },
+    "activity": {
+      "title": "Activiteitengeschiedenis"
+    },
+    "errors": {
+      "INVALID": "Controleer de invoer.",
+      "NOT_FOUND": "Dat item bestaat niet.",
+      "DUPLICATE": "Dat bestaat al.",
+      "SPAM": "Afgewezen als spam.",
+      "TOO_MANY": "Te veel aanvragen.",
+      "BAD_STATE": "Dat is niet mogelijk in de huidige toestand.",
+      "FORBIDDEN": "Dat mag je niet doen.",
+      "TOO_EARLY": "Te vroeg: een bestelling is klaar vanaf de dag voor de afhaaldag en wordt afgehaald op de afhaaldag.",
+      "HAS_ORDERS": "Er zijn al meer eenheden beloofd voor een komende dag dan die limiet toelaat."
+    },
+    "dashboard": {
+      "title": "Overzicht",
+      "dueToday": "Vandaag mee te geven",
+      "pending": "Wachten op voorschot",
+      "upcoming": "Latere bestellingen",
+      "value": "Besteld bedrag vandaag"
+    },
+    "od": {
+      "title": "Bestellingen",
+      "day": "Afhaaldag",
+      "show": "Toon",
+      "none": "Geen bestellingen voor die dag.",
+      "ready": "Klaar",
+      "collected": "Afgehaald",
+      "cancel": "Bestelling annuleren",
+      "reason": "Reden van annulatie",
+      "deposit": "voorschot {amount}",
+      "at": "om {time}"
+    },
+    "pd": {
+      "title": "Productie",
+      "day": "Dag",
+      "show": "Toon",
+      "units": "{ordered} van {max}"
+    },
+    "pr": {
+      "title": "Producten",
+      "pause": "Pauzeren",
+      "resume": "Hervatten",
+      "hide": "Verbergen",
+      "show": "Tonen",
+      "new": "Product toevoegen",
+      "category": "Categorie",
+      "price": "Prijs in euro",
+      "lead": "Doorlooptijd (dagen)",
+      "cutoff": "Uiterste uur",
+      "max": "Dagelijkse limiet (eenheden)",
+      "custom": "Taart op maat (smaak, tekst, voorschot)",
+      "nameEn": "Naam (Engels)",
+      "nameNl": "Naam (Nederlands)",
+      "nameFr": "Naam (Frans)",
+      "descEn": "Beschrijving (Engels)",
+      "descNl": "Beschrijving (Nederlands)",
+      "descFr": "Beschrijving (Frans)"
+    }
+  },
+  "meta": {
+    "homeTitle": "Zoet & Zout – taarten en bakkerijbestellingen in Leuven",
+    "homeDesc": "Demobakkerij: taarten op maat met eigen smaak en boodschap, gebak en brood. Bestel om af te halen, zie de vroegste dag en betaal een voorschot voor taarten op maat.",
+    "menuTitle": "Taarten, gebak en brood – Zoet & Zout",
+    "menuDesc": "Taarten op maat, gebak en brood met groottes, smaken en doorlooptijden."
+  },
+  "demoBanner": "Demowebsite – fictieve bakkerij. Bestellen is gratis in deze demo, er wordt niets gebakken en er wordt geen e-mail verstuurd.",
+  "privacy": {
+    "title": "Privacyverklaring (plaatshouder)",
+    "p1": "Dit is een demowebsite. Vervang deze tekst door je echte privacyverklaring voordat je live gaat.",
+    "p2": "Een bestelling bewaart je naam, e-mail, telefoonnummer, de tekst die je op een taart wilt en je opmerking zodat we ze kunnen bakken en je ze via je privélink kunt volgen. Je winkelmandje wordt in een cookie in je browser bewaard tot je bestelt. Geen trackingcookies en geen echte betaalgegevens: het voorschot in deze demo is enkel gesimuleerd.",
+    "p3": "Allergieopmerkingen die je toevoegt worden enkel gebruikt om de bakkers te informeren."
+  },
+  "home": {
+    "kicker": "Leuven · op bestelling gebakken",
+    "title": "Gemaakt voor jouw dag.",
+    "lead": "Kies een taart, een smaak en een boodschap. We tonen de vroegste afhaaldag voor alles in je mandje en houden je plaats 24 uur vast terwijl je het voorschot betaalt.",
+    "cta": "Bekijk de bakkerij",
+    "hoursTitle": "Afhalen",
+    "hours": "Dinsdag tot zaterdag 08:00–17:00, zondag 08:00–13:00. Gesloten op maandag, Eerste Kerstdag en Nieuwjaarsdag.",
+    "rulesTitle": "Zo werkt bestellen",
+    "rules": "Elk product heeft een doorlooptijd en een dagelijkse limiet. Taarten op maat vragen een voorschot van 30% binnen 24 uur. Je kunt gratis annuleren tot 48 uur voor de afhaaldag."
+  },
+  "menu": {
+    "title": "Taarten, gebak en brood",
+    "lead": "Prijzen zijn inclusief btw. Gepauzeerde producten zijn aangeduid.",
+    "add": "Toevoegen aan mandje",
+    "qty": "Aantal",
+    "size": "Grootte",
+    "flavour": "Smaak",
+    "inscription": "Tekst op de taart (max 30 tekens, optioneel)",
+    "paused": "Voorlopig gepauzeerd",
+    "leadSame": "Zelfde dag bij bestelling voor {h}:00",
+    "leadDays": "Bestel {n} dag(en) vooraf (voor {h}:00)",
+    "custom": "Taart op maat: 30% voorschot",
+    "added": "Toegevoegd aan je mandje.",
+    "cartLink": "Mandje bekijken ({n}) · {total}"
+  },
+  "cart": {
+    "title": "Je mandje",
+    "empty": "Je mandje is leeg.",
+    "remove": "Verwijderen",
+    "plus": "Eén meer",
+    "minus": "Eén minder",
+    "total": "Totaal",
+    "deposit": "Voorschot na het bestellen (30% van de bestelling)",
+    "earliest": "Vroegste afhaling voor dit mandje: {day}",
+    "checkout": "Kies een afhaaldag",
+    "fix": "Er is iets in je mandje veranderd: {msg}"
+  },
+  "ck": {
+    "title": "Afrekenen",
+    "day": "Afhaaldag",
+    "window": "Afhaaluur",
+    "soldOut": "(uitverkocht)",
+    "noDays": "Geen afhaaldag mogelijk voor dit mandje in de komende 30 dagen.",
+    "details": "Je gegevens",
+    "name": "Naam",
+    "email": "E-mail (voor je privélink)",
+    "phone": "Telefoon",
+    "note": "Allergieën of opmerkingen (optioneel)",
+    "pay": "Je betaalt de rest bij afhaling.",
+    "hp": "Laat dit veld leeg",
+    "submit": "Bestelling plaatsen",
+    "submitting": "Plaatsen…",
+    "show": "Toon uren"
+  },
+  "ckerr": {
+    "INVALID": "Controleer je naam, e-mail, telefoon en het mandje.",
+    "SPAM": "Dit lijkt spam, dus het werd niet verstuurd.",
+    "SOLD_OUT": "Sorry, een van de producten is uitverkocht voor die dag. Kies een andere dag.",
+    "TOO_SOON": "Die dag is te vroeg voor iets in je mandje.",
+    "OUT_OF_WINDOW": "Je kunt tot 30 dagen vooruit bestellen.",
+    "BAD_WINDOW": "Dat afhaaluur is niet beschikbaar.",
+    "TOO_MANY": "Je hebt al drie openstaande bestellingen.",
+    "EMPTY_CART": "Je mandje is leeg.",
+    "PRODUCT_GONE": "Een product in je mandje is niet meer beschikbaar.",
+    "PRODUCT_PAUSED": "Een product in je mandje is gepauzeerd.",
+    "BAD_VARIANT": "Een grootte in je mandje is niet geldig.",
+    "BAD_FLAVOUR": "Een taart op maat heeft een van zijn smaken nodig.",
+    "BAD_INSCRIPTION": "De tekst op een taart mag maximaal 30 letters, cijfers of eenvoudige leestekens bevatten, en enkel taarten op maat dragen tekst.",
+    "generic": "Er ging iets mis. Probeer opnieuw."
+  },
+  "od": {
+    "title": "Je bestelling",
+    "number": "Bestelling #{n}",
+    "newNote": "Bedankt! Bewaar deze pagina: de link is privé en toont hoe je bestelling vordert.",
+    "status": {
+      "PENDING_DEPOSIT": "Wacht op voorschot",
+      "CONFIRMED": "Bevestigd",
+      "READY": "Klaar om af te halen",
+      "COLLECTED": "Afgehaald",
+      "CANCELLED": "Geannuleerd",
+      "EXPIRED": "Verlopen"
+    },
+    "pickup": "Afhaling",
+    "reason": "Reden",
+    "depositTitle": "Betaal het voorschot",
+    "depositText": "Je taart op maat wordt voor je vastgehouden tot {time}. Betaal het voorschot van {amount} voor dan, anders gaat de plaats naar iemand anders. In deze demo simuleert de knop enkel de betaling.",
+    "pay": "Voorschot betalen (demo)",
+    "paid": "Voorschot betaald: {amount}. De rest betaal je bij afhaling.",
+    "cancel": "Deze bestelling annuleren",
+    "cancelHint": "Gratis tot 48 uur voor de afhaaldag opent.",
+    "cancelled": "Bestelling geannuleerd.",
+    "late": "Online annuleren sloot 48 uur voor de afhaaldag. Bel ons.",
+    "err": {
+      "LATE": "Te laat om online te annuleren. Bel ons.",
+      "BAD_STATE": "Dat kan niet meer.",
+      "EXPIRED": "Deze bestelling is verlopen omdat het voorschot niet op tijd werd betaald.",
+      "NOT_FOUND": "Deze link is niet geldig."
+    }
+  }
+}

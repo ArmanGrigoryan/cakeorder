@@ -1,0 +1,153 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---- Shell models (keep): users, contact messages, activity log. Add the domain models below and extend Role if needed. ----
+enum Role {
+  OWNER
+  STAFF
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  role         Role     @default(STAFF)
+  createdAt    DateTime @default(now())
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  messageNo Int      @unique @default(autoincrement())
+  name      String
+  email     String
+  topic     String
+  body      String
+  handled   Boolean  @default(false)
+  locale    String   @default("en")
+  createdAt DateTime @default(now())
+}
+
+model ActivityLog {
+  id        String   @id @default(cuid())
+  actor     String
+  action    String
+  entity    String
+  entityId  String?
+  detail    String?
+  createdAt DateTime @default(now())
+}
+
+// ---- Domain: cake and bakery ordering (made to order: lead times, daily production limits, deposit for custom cakes) ----
+enum OrderStatus {
+  PENDING_DEPOSIT
+  CONFIRMED
+  READY
+  COLLECTED
+  CANCELLED
+  EXPIRED
+}
+
+model Category {
+  id       String    @id @default(cuid())
+  slug     String    @unique
+  nameEn   String
+  nameNl   String
+  nameFr   String
+  position Int       @default(0)
+  products Product[]
+}
+
+model Product {
+  id         String      @id @default(cuid())
+  slug       String      @unique
+  categoryId String
+  category   Category    @relation(fields: [categoryId], references: [id])
+  nameEn     String
+  nameNl     String
+  nameFr     String
+  descEn     String
+  descNl     String
+  descFr     String
+  leadDays   Int         @default(0)
+  cutoffHour Int         @default(14)
+  dailyMax   Int
+  custom     Boolean     @default(false)
+  flavours   Json        @default("[]")
+  available  Boolean     @default(true)
+  active     Boolean     @default(true)
+  position   Int         @default(0)
+  variants   Variant[]
+  stock      DayStock[]
+  lines      OrderLine[]
+}
+
+model Variant {
+  id         String      @id @default(cuid())
+  productId  String
+  product    Product     @relation(fields: [productId], references: [id], onDelete: Cascade)
+  nameEn     String
+  nameNl     String
+  nameFr     String
+  priceCents Int
+  position   Int         @default(0)
+  lines      OrderLine[]
+}
+
+// How many units of a product are promised for a pickup day. The database refuses to go above the daily production limit.
+model DayStock {
+  productId String
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  day       DateTime @db.Date
+  max       Int
+  ordered   Int      @default(0)
+
+  @@id([productId, day])
+}
+
+model Order {
+  id            String      @id @default(cuid())
+  token         String      @unique
+  number        Int         @unique @default(autoincrement())
+  name          String
+  email         String
+  phone         String
+  pickupDay     DateTime    @db.Date
+  windowStart   Int
+  status        OrderStatus @default(CONFIRMED)
+  totalCents    Int
+  depositCents  Int         @default(0)
+  depositPaidAt DateTime?
+  expiresAt     DateTime?
+  note          String?
+  cancelReason  String?
+  placedAt      DateTime    @default(now())
+  lines         OrderLine[]
+
+  @@index([pickupDay, status])
+  @@index([status, expiresAt])
+  @@index([email])
+}
+
+model OrderLine {
+  id          String   @id @default(cuid())
+  orderId     String
+  order       Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId   String
+  product     Product  @relation(fields: [productId], references: [id])
+  variantId   String
+  variant     Variant  @relation(fields: [variantId], references: [id])
+  name        String
+  variantName String
+  flavour     String?
+  inscription String?
+  qty         Int
+  unitCents   Int
+  lineCents   Int
+}

@@ -1,0 +1,242 @@
+{
+  "skip": "Skip to content",
+  "nav": {
+    "language": "Language",
+    "admin": "Staff login",
+    "menu": "Bakery",
+    "order": "My order",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacy notice (placeholder)",
+    "demo": "Zoet & Zout is a portfolio demo. The bakery, products and people are fictional."
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "home": "Back to home"
+  },
+  "login": {
+    "title": "Staff login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "invalid": "Wrong email or password.",
+    "demoHint": "Demo accounts: owner@cakeorder.demo or staff@cakeorder.demo, password demo1234"
+  },
+  "contact": {
+    "title": "Contact us",
+    "name": "Your name",
+    "email": "Email",
+    "topic": "Topic",
+    "body": "Your message",
+    "bodyHint": "At least 10 characters.",
+    "hp": "Leave this field empty",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "privacy": "We keep your name, email and message only to answer you.",
+    "thanksTitle": "Thank you!",
+    "thanks": "Your message is in. We reply within two working days.",
+    "lead": "Questions, allergies or a special cake? Write to us and we answer quickly."
+  },
+  "conterr": {
+    "INVALID": "Please check the form: a name, a valid email, a topic and a message of at least 10 characters.",
+    "SPAM": "Your message looks like spam and was not sent.",
+    "TOO_MANY": "Too many messages from this email today.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "messages": "Messages",
+      "activity": "Activity",
+      "signOut": "Sign out",
+      "orders": "Orders",
+      "production": "Production",
+      "products": "Products"
+    },
+    "forbidden": "You do not have access to this page.",
+    "done": "Saved.",
+    "save": "Save",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "open": "Open",
+    "empty": "Nothing here yet.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Mark handled",
+      "reopen": "Reopen"
+    },
+    "activity": {
+      "title": "Activity history"
+    },
+    "errors": {
+      "INVALID": "Please check the input.",
+      "NOT_FOUND": "That item does not exist.",
+      "DUPLICATE": "That already exists.",
+      "SPAM": "Rejected as spam.",
+      "TOO_MANY": "Too many requests.",
+      "BAD_STATE": "That is not possible in the current state.",
+      "FORBIDDEN": "You are not allowed to do that.",
+      "TOO_EARLY": "Too early: an order is ready from the day before its pickup day and collected on the pickup day.",
+      "HAS_ORDERS": "More units are already promised for a coming day than that limit allows."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "dueToday": "To hand over today",
+      "pending": "Waiting for deposit",
+      "upcoming": "Later orders",
+      "value": "Order value today"
+    },
+    "od": {
+      "title": "Orders",
+      "day": "Pickup day",
+      "show": "Show",
+      "none": "No orders for that day.",
+      "ready": "Ready",
+      "collected": "Collected",
+      "cancel": "Cancel order",
+      "reason": "Reason for cancelling",
+      "deposit": "deposit {amount}",
+      "at": "at {time}"
+    },
+    "pd": {
+      "title": "Production",
+      "day": "Day",
+      "show": "Show",
+      "units": "{ordered} of {max}"
+    },
+    "pr": {
+      "title": "Products",
+      "pause": "Pause",
+      "resume": "Resume",
+      "hide": "Hide",
+      "show": "Show",
+      "new": "Add a product",
+      "category": "Category",
+      "price": "Price in euro",
+      "lead": "Lead time (days)",
+      "cutoff": "Cut-off hour",
+      "max": "Daily limit (units)",
+      "custom": "Custom cake (flavour, text, deposit)",
+      "nameEn": "Name (English)",
+      "nameNl": "Name (Dutch)",
+      "nameFr": "Name (French)",
+      "descEn": "Description (English)",
+      "descNl": "Description (Dutch)",
+      "descFr": "Description (French)"
+    }
+  },
+  "meta": {
+    "homeTitle": "Zoet & Zout – cakes and bakery orders in Leuven",
+    "homeDesc": "Demo bakery: custom cakes with your own flavour and message, pastries and bread. Order for pickup, see the earliest day and pay a deposit for custom cakes.",
+    "menuTitle": "Cakes, pastries and bread – Zoet & Zout",
+    "menuDesc": "Custom cakes, pastries and bread with sizes, flavours and lead times."
+  },
+  "demoBanner": "Demo website – fictional bakery. Orders are free in this demo, nothing is baked and no email is sent.",
+  "privacy": {
+    "title": "Privacy notice (placeholder)",
+    "p1": "This is a demo website. Replace this text with your real privacy notice before going live.",
+    "p2": "An order stores your name, email, phone number, the text you want on a cake and your note so we can bake it and you can follow it through your private link. Your cart is kept in a cookie in your browser until you order. No tracking cookies and no real payment details: the deposit in this demo is only simulated.",
+    "p3": "Allergy notes you add are only used to brief the bakers."
+  },
+  "home": {
+    "kicker": "Leuven · baked to order",
+    "title": "Made for your day.",
+    "lead": "Choose a cake, a flavour and a message. We show the earliest pickup day for everything in your basket and hold your place for 24 hours while you pay the deposit.",
+    "cta": "See the bakery",
+    "hoursTitle": "Pickup",
+    "hours": "Tuesday to Saturday 08:00–17:00, Sunday 08:00–13:00. Closed on Mondays, Christmas Day and New Year's Day.",
+    "rulesTitle": "How ordering works",
+    "rules": "Every product has a lead time and a daily limit. Custom cakes need a 30% deposit within 24 hours. You can cancel free until 48 hours before the pickup day."
+  },
+  "menu": {
+    "title": "Cakes, pastries and bread",
+    "lead": "Prices include VAT. Paused products are marked.",
+    "add": "Add to basket",
+    "qty": "Quantity",
+    "size": "Size",
+    "flavour": "Flavour",
+    "inscription": "Text on the cake (max 30 characters, optional)",
+    "paused": "Paused for now",
+    "leadSame": "Same day if ordered before {h}:00",
+    "leadDays": "Order {n} day(s) ahead (before {h}:00)",
+    "custom": "Custom cake: 30% deposit",
+    "added": "Added to your basket.",
+    "cartLink": "View basket ({n}) · {total}"
+  },
+  "cart": {
+    "title": "Your basket",
+    "empty": "Your basket is empty.",
+    "remove": "Remove",
+    "plus": "One more",
+    "minus": "One less",
+    "total": "Total",
+    "deposit": "Deposit due after ordering (30% of the order)",
+    "earliest": "Earliest pickup for this basket: {day}",
+    "checkout": "Choose a pickup day",
+    "fix": "Something in your basket changed: {msg}"
+  },
+  "ck": {
+    "title": "Checkout",
+    "day": "Pickup day",
+    "window": "Pickup time",
+    "soldOut": "(sold out)",
+    "noDays": "No pickup day is possible for this basket in the next 30 days.",
+    "details": "Your details",
+    "name": "Name",
+    "email": "Email (for your private link)",
+    "phone": "Phone",
+    "note": "Allergies or notes (optional)",
+    "pay": "You pay the rest at pickup.",
+    "hp": "Leave this field empty",
+    "submit": "Place order",
+    "submitting": "Placing…",
+    "show": "Show times"
+  },
+  "ckerr": {
+    "INVALID": "Please check your name, email, phone and the basket.",
+    "SPAM": "This looks like spam, so it was not sent.",
+    "SOLD_OUT": "Sorry, one of the products is sold out for that day. Pick another day.",
+    "TOO_SOON": "That day is too soon for something in your basket.",
+    "OUT_OF_WINDOW": "You can order up to 30 days ahead.",
+    "BAD_WINDOW": "That pickup time is not available.",
+    "TOO_MANY": "You already have three open orders.",
+    "EMPTY_CART": "Your basket is empty.",
+    "PRODUCT_GONE": "A product in your basket is no longer available.",
+    "PRODUCT_PAUSED": "A product in your basket is paused.",
+    "BAD_VARIANT": "A size in your basket is not valid.",
+    "BAD_FLAVOUR": "A custom cake needs one of its flavours.",
+    "BAD_INSCRIPTION": "The text on a cake can have at most 30 letters, digits or simple punctuation, and only custom cakes carry text.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "od": {
+    "title": "Your order",
+    "number": "Order #{n}",
+    "newNote": "Thank you! Keep this page: the link is private and it shows how your order is coming along.",
+    "status": {
+      "PENDING_DEPOSIT": "Waiting for deposit",
+      "CONFIRMED": "Confirmed",
+      "READY": "Ready for pickup",
+      "COLLECTED": "Collected",
+      "CANCELLED": "Cancelled",
+      "EXPIRED": "Expired"
+    },
+    "pickup": "Pickup",
+    "reason": "Reason",
+    "depositTitle": "Pay the deposit",
+    "depositText": "Your custom cake is held for you until {time}. Pay the deposit of {amount} before then, or the place is given to someone else. In this demo the button only simulates the payment.",
+    "pay": "Pay deposit (demo)",
+    "paid": "Deposit paid: {amount}. The rest is paid at pickup.",
+    "cancel": "Cancel this order",
+    "cancelHint": "Free until 48 hours before the pickup day opens.",
+    "cancelled": "Order cancelled.",
+    "late": "Online cancelling closed 48 hours before the pickup day. Please call us.",
+    "err": {
+      "LATE": "Too late to cancel online. Please call us.",
+      "BAD_STATE": "That is not possible any more.",
+      "EXPIRED": "This order expired because the deposit was not paid in time.",
+      "NOT_FOUND": "This link is not valid."
+    }
+  }
+}
